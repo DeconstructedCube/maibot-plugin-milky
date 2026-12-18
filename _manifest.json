@@ -21,7 +21,7 @@
   },
   "sdk": {
     "min_version": "2.19.0",
-    "max_version": "2.22.99"
+    "max_version": "2.99.99"
   },
   "plugin_type": "adapter",
   "display": {
